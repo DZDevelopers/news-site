@@ -1,0 +1,223 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding-top: 176px;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+}
+
+#header {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 1000;
+    background: white;
+}
+
+.top-header {
+    height: 100px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 40px;
+
+    background: white;
+
+    transition: height 0.3s ease;
+}
+
+
+/* Logo */
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.logo small {
+    display: block;
+    font-size: 11px;
+    font-weight: normal;
+    color: #222;
+}
+
+
+/* Date */
+
+.date {
+    font-size: 13px;
+    color: #222;
+}
+.date.scrolled {
+    font-size: 1px;
+    color: #ffffff;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.shortcuts-bar {
+    height: 76px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 35px;
+
+    background: #f5f5f5;
+
+    position: relative;
+
+    transition: all 0.3s ease;
+}
+
+
+/* =========================
+   NAVIGATION LINKS
+========================= */
+
+.nav-links {
+    display: flex;
+    align-items: right;
+    justify-content: right;
+    gap: 35px;
+    flex: 1;
+
+    height: 100%;
+
+    transition: margin 0.3s ease;
+    margin-left: 0;
+    margin-right: 35px; 
+    
+}
+
+.nav-links a {
+    color: #000000;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+    background: transparent;
+    padding: 25px 10px;
+    text-decoration: underline green;
+}
+
+#header.scrolled .nav-links {
+    margin-left: 70px;
+    margin-right: 170px;
+}
+
+
+.shortcut-item:hover {
+    color: #15ff00;
+    text-underline-position: below;
+}
+
+
+/* =========================
+   SEARCH
+========================= */
+
+.nav-search {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #15ff00;
+    color: white;
+
+    font-size: 24px;
+
+    flex-shrink: 0;
+
+    position: absolute;
+    left: 35px;
+}
+
+
+/* =========================
+   SMALL LOGO
+========================= */
+
+.small-logo {
+    display: none;
+
+    position: absolute;
+    right: 35px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    align-items: center;
+}
+
+.small-logo img {
+    width: 140px;
+    height: auto;
+}
+
+#header.scrolled .small-logo {
+    display: flex;
+}
+
+/* =========================
+   SCROLLED STATE
+========================= */
+
+#header.scrolled .top-header {
+    height: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+
+/* Navigation */
+
+#header.scrolled .shortcuts-bar {
+    height: 76px;
+
+    background: white;
+
+    border-bottom: 1px solid #eee;
+}
+
+
+/* Hide normal navigation logo */
+
+#header.scrolled .small-logo {
+    display: flex;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.content {
+
+    height: 2000px;
+
+    padding: 50px;
+
+    background: #fafafa;
+}
